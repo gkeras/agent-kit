@@ -1,0 +1,13 @@
+# Roadmap
+
+Each item is a user story: `As a <user>, I want <task>, so that <benefit>.`
+When a story gets a spec, append `(spec: specs/YYYY-MM-DD-name)`. Tick it when merged.
+
+## Phase 1: Walking skeleton
+- [ ] As a ..., I want ..., so that ...
+
+## Phase 2: ...
+- [ ] ...
+
+## Later
+- [ ] ...
