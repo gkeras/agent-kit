@@ -2,40 +2,41 @@
 
 Reusable Spec-Driven Development kit with mentoring, for any project. Nothing here is project-specific.
 
-- `global/AGENTS.md`: your personal global instructions (mentoring behavior and "About me"). Loaded automatically by your agents once linked. Never commit it to a project.
-- `skills/`: `sdd-constitution`, `feature-spec`, `feature-implement`, `feature-validate`, `replan`. Each has its templates in `assets/` and works on its own.
+- `global/AGENTS.md`: your personal global instructions (mentoring rules and "About me"). Never commit it to a project.
+- `skills/`: `sdd-constitution`, `feature-spec`, `feature-implement`, `feature-validate`, `replan`. Each has its templates in `assets/`.
 
-## Install once per machine (Linux)
+## Install (Linux, once per machine)
 
-1. Fill in the "About me" lines in `global/AGENTS.md`.
-2. Back up any global instruction files you already have: `~/.gemini/AGENTS.md` and `~/.config/opencode/AGENTS.md`. The links below replace them.
-3. Run:
+1. Put this folder at `~/agent-kit` and fill in "About me" in `global/AGENTS.md`. Optional: `cd ~/agent-kit && git init && git add . && git commit -m "chore: initial agent kit"`.
+2. Check that these paths don't exist yet (each should say "No such file"):
 
 ```
-cp -r agent-kit ~/agent-kit
-cd ~/agent-kit && git init && git add . && git commit -m "chore: initial agent kit"
+ls ~/.gemini/config/skills ~/.config/opencode/skills ~/.config/opencode/AGENTS.md
+```
 
-# global instructions (always loaded)
-mkdir -p ~/.config/opencode ~/.gemini
-ln -sfn ~/agent-kit/global/AGENTS.md ~/.config/opencode/AGENTS.md
-ln -sfn ~/agent-kit/global/AGENTS.md ~/.gemini/AGENTS.md
+3. Link everything. One link per item, nothing is copied:
 
-# skills
-mkdir -p ~/.config/opencode/skills ~/.gemini/antigravity/skills
-for s in ~/agent-kit/skills/*; do
-  n=$(basename "$s")
-  ln -sfn "$s" ~/.config/opencode/skills/"$n"
-  ln -sfn "$s" ~/.gemini/antigravity/skills/"$n"
-done
+```
+ln -s ~/agent-kit/skills ~/.gemini/config/skills
+ln -s ~/agent-kit/global/AGENTS.md ~/.gemini/AGENTS.md
+mkdir -p ~/.config/opencode
+ln -s ~/agent-kit/skills ~/.config/opencode/skills
+ln -s ~/agent-kit/global/AGENTS.md ~/.config/opencode/AGENTS.md
 ```
 
 4. Restart the IDE or agent.
 
-## Test it
+If step 2 shows that something already exists, stop and look at it before linking. Back up any existing global `AGENTS.md`.
 
-In a project that already has its own `AGENTS.md`, ask each agent: "Recite your instructions" and "List your skills". You should see the mentor rules and all five skills.
+## Test
 
-OpenCode note: a bug report says a global `AGENTS.md` can be ignored when a project `AGENTS.md` exists. If the mentor rules are missing in OpenCode, add the file to `instructions` in `~/.config/opencode/opencode.json`. The project template also carries a three-line mentoring minimum as a safety net.
+In a project that has its own `AGENTS.md`, ask each agent: "Recite your instructions" and "List your skills". You should see the mentor rules and all five skills.
+
+## Notes per agent
+
+- **Antigravity IDE:** global skills go in `~/.gemini/config/skills` (read by the app, CLI and IDE). Older versions used `~/.gemini/antigravity/skills`; if the IDE doesn't see your skills, check that folder too. A `GEMINI.md` in a project root takes precedence over `AGENTS.md`.
+- **OpenCode:** a bug report says a global `AGENTS.md` can be ignored when a project `AGENTS.md` exists. If the mentor rules are missing, add the file to `instructions` in `~/.config/opencode/opencode.json`. The project template also carries a three-line mentoring minimum as a safety net.
+- **Project-level skills (only if you ever want them):** `<project>/.agents/skills/`.
 
 ## Start a project
 
