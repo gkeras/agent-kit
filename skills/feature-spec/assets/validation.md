@@ -1,7 +1,7 @@
 # Validation: <feature name>
 
 ## Automated
-- Verification commands from `specs/tech-stack.md` pass.
+- Verification commands from `AGENTS.md` pass.
 - [ ] Test: ... (covers R1, E1)
 
 ## Manual
@@ -14,4 +14,4 @@
 - [ ] Roadmap story ticked and spec linked
 
 ## What I learned
-(filled in by feature-validate; approved by the user)
+- ...

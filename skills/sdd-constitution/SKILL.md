@@ -22,7 +22,7 @@ Ask at most 5 questions in one message (use your question tool if you have one, 
 Show each file and wait for approval before the next.
 
 - **`specs/mission.md`** (the why): core idea, audience, domain terms, principles, v1 scope, non-goals. Template: `assets/mission.md`.
-- **`specs/tech-stack.md`** (how it fits): stack, architecture rules, data rules (only if the project stores data), conventions, verification commands, git rules. Move the old `AGENTS.md` rules and any project-specific decisions here. Verify each command exists; mark unknown ones "to configure". Template: `assets/tech-stack.md`.
+- **`specs/tech-stack.md`** (technical constraints): stack, architecture rules, data rules (only if the project stores data). Move any project-specific architecture or data decisions here. Template: `assets/tech-stack.md`.
 - **`specs/roadmap.md`** (what, in order): phases of one-line user stories. Template: `assets/roadmap.md`. Rules:
   - Story format: `As a <user>, I want <task>, so that <benefit>.`
   - Phase 1 is a walking skeleton: the thinnest end-to-end slice a user can actually use. Never organize work by layer.
@@ -32,7 +32,7 @@ Show each file and wait for approval before the next.
 If a template cannot be read, use its section headings as listed above.
 
 ### 5. Link it
-Replace `AGENTS.md` with `assets/AGENTS.md`, only after its old rules are safely in `tech-stack.md`.
+Update `AGENTS.md` using `assets/AGENTS.md`: migrate any existing project rules you gathered in step 2, and fill in conventions, verification commands (verify each exists; mark unknown ones "to configure"), and git rules. Show `AGENTS.md` and wait for approval.
 
 ### 6. Teach and stop
 Explain what each file is for and what goes wrong without it, then ask one comprehension check (a "what happens if...?" question the user answers in words). Suggest a `docs:` commit message. Do not commit or merge.
