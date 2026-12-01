@@ -20,8 +20,14 @@ What this feature stores, and which data rules from `specs/tech-stack.md` apply.
 1. Group name
    - [ ] 1.1 Task (one reviewable diff). Tests: ... (covers R1)
 
+## Manual checks
+1. <Step to run manually>. Expected result: <observable outcome>
+
 ## Concepts likely new to the user
 - ...
 
 ## Rules check
 Compliance with `specs/tech-stack.md`. Conflicts found: ...
+
+## What I learned
+- (filled during feature-validate)

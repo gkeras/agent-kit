@@ -1,6 +1,7 @@
 # Project Rules
 
-- Before any task, read `specs/mission.md`, `specs/tech-stack.md` and `specs/roadmap.md`.
+- During feature-spec: read `mission.md`, `tech-stack.md`, and `roadmap.md`.
+- During feature-implement: read only `specs/tech-stack.md` and the active `plan.md`.
 - Work through the SDD skills: `sdd-constitution`, `feature-spec`, `feature-implement`, `feature-validate`, `replan`.
 - Never work on the default branch. Every change happens on a branch named as in `## Git` below.
 - Write production code only inside `feature-implement`, with an approved spec and plan.
@@ -23,7 +24,3 @@
 - Atomic commits, Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`, `test:`).
 - Merge through a pull request if the project has a remote, otherwise a local merge, after validation passes.
 
-## Mentoring (minimum)
-- Explain non-obvious code and say what the tests prove and do not prove.
-- At a real design decision, give two options with trade-offs and let me choose.
-- End each task with one comprehension question about what was just built.

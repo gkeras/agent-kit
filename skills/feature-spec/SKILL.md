@@ -1,6 +1,6 @@
 ---
 name: feature-spec
-description: Starts a new feature from the next unchecked user story in specs/roadmap.md. Creates a feature branch, interviews the user, and writes a dated spec folder under specs/ with requirements.md, plan.md and validation.md. Stops for user approval before any implementation. Use when the user says "feature spec", "next story", "next phase", "start the next feature", or "spec this story".
+description: Starts a new feature from the next unchecked user story in specs/roadmap.md. Creates a feature branch, interviews the user, and writes a dated spec folder under specs/ with requirements.md and plan.md. Stops for user approval before any implementation. Use when the user says "feature spec", "next story", "next phase", "start the next feature", or "spec this story".
 ---
 
 # Feature Spec
@@ -33,8 +33,7 @@ Wait for all answers. At most one follow-up round if answers are ambiguous.
 Each file starts with `Status: Draft`. Only the user sets `Approved`.
 
 - **`requirements.md`** (WHAT and WHY, in behavior terms). Template: `assets/requirements.md`. Sections: Story, Purpose, Scope (in/out), Behavior (`R1, R2...`), Edge cases (`E1, E2...`), Open questions (empty before approval). **Forbidden:** library or package names, query or schema code, source file paths, code, test names. Test: if swapping a library would make a sentence false, move it to `plan.md`.
-- **`plan.md`** (HOW). Template: `assets/plan.md`. Sections: Approach and decisions (two options with trade-offs each, marked `pending user` until chosen), Persistence (only if the feature stores data: what is stored and which data rules from `tech-stack.md` apply), Affected files, Tasks (numbered `- [ ]`, each one reviewable diff naming its tests), Concepts likely new to the user, Rules check against `specs/tech-stack.md`.
-- **`validation.md`**. Template: `assets/validation.md`. Sections: Automated (verification commands from `AGENTS.md` plus specific tests tagged with the `R`/`E` ids they cover), Manual (steps and expected results), Definition of done, What I learned (left empty).
+- **`plan.md`** (HOW and verification). Template: `assets/plan.md`. Sections: Approach and decisions (two options with trade-offs each, marked `pending user` until chosen), Persistence (only if the feature stores data: what is stored and which data rules from `tech-stack.md` apply), Affected files, Tasks (numbered `- [ ]`, each one reviewable diff naming its tests tagged with the R/E ids they cover), Manual checks (steps and expected results for anything not covered by automated tests), Concepts likely new to the user, Rules check against `specs/tech-stack.md`, What I learned (left empty until validation).
 
 If a template cannot be read, use the section lists above.
 
@@ -42,7 +41,7 @@ If a template cannot be read, use the section lists above.
 In `specs/roadmap.md`, append `(spec: specs/YYYY-MM-DD-<feature-name>)` to the story.
 
 ### 7. Consistency check, then stop
-Compare the three files with the constitution. Report any contradiction instead of resolving it silently. Ask the user to review. Do not start implementing, and do not commit unless asked (suggest a `docs:` commit message).
+Compare both files with the constitution. Report any contradiction instead of resolving it silently. Ask the user to review. Do not start implementing, and do not commit unless asked (suggest a `docs:` commit message).
 
 ## Constraints
 - No new dependencies without user approval.
