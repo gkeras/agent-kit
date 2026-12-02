@@ -72,14 +72,15 @@ Type these inline keywords in any prompt to temporarily override the default men
 
 ## Multi-Agent Free-Tier Routing Cheat Sheet
 
-Assign each phase of the SDD workflow to the tool whose rate-limit reset window best matches the workload:
+Route **high-leverage architectural thinking** to your strongest reasoning tool, and delegate **well-specified execution** to high-volume free tiers:
 
 | Phase / Task | Recommended Tool | Why |
 | :--- | :--- | :--- |
-| **`sdd-constitution` & `feature-spec`** | **Kilo Code** (`kilo-auto/free`) | High hourly request limit (~200 req/hr) handles multi-turn spec interviews without draining weekly pools. |
-| **`feature-implement` (Multi-file slices)** | **Google Antigravity** (Planning Mode) | Best reserved for heavy multi-file test-first implementation and built-in browser UI verification. |
-| **Daily typing, boilerplate & small edits** | **GitHub Copilot** (Student) | Unlimited inline autocomplete lets you write routine code and test assertions without spending agent turns. |
-| **`feature-validate`, `replan` & CLI checks** | **OpenCode** (Terminal) | Fast shell execution for running test suites, checking `git diff`, and applying single-file fixes. |
+| **`sdd-constitution` & `feature-spec`** | **Google Antigravity** (Planning Mode) or **Copilot Chat** | Runs once per project/story; strong reasoning catches edge cases (`E1`) and architectural flaws before code exists. |
+| **`feature-implement` (Single-module tasks)** | **Kilo Code** (`kilo-auto/free`) or **OpenCode** (`deepseek-v4.1-flash-free`) | Once `plan.md` defines exact files and tests, high-limit free models (~200 req/hr on Kilo) execute scoped tasks cheaply. |
+| **`feature-implement` (Cross-cutting / UI tasks)** | **Google Antigravity** | Best saved for multi-file wiring and built-in browser verification where autonomous agent tools matter. |
+| **Daily typing, boilerplate & test assertions** | **GitHub Copilot** (Student) | Unlimited inline autocomplete lets you write routine code directly without burning agent turns. |
+| **`feature-validate`, `replan` & CLI checks** | **OpenCode** (Terminal) | Fast shell execution for running verification commands, inspecting `git diff`, and updating docs. |
 
 ### Handoff Rules Between Tools
 1. **Anchor context first:** Point the incoming tool to `AGENTS.md` and the active `specs/YYYY-MM-DD-<feature>/` folder before starting.
