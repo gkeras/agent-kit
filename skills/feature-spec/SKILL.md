@@ -5,7 +5,7 @@ description: Starts a new feature from the next unchecked user story in specs/ro
 
 # Feature Spec
 
-Adapted from the DeepLearning.AI SDD course skill. Writes specs only, never production code. Templates are in this skill's `assets/` folder. Project-specific rules come from `specs/tech-stack.md`, not from this skill.
+Writes specs only, never production code. Templates are in this skill's `assets/` folder. Project-specific rules come from `specs/tech-stack.md`, not from this skill.
 
 ## Workflow
 
