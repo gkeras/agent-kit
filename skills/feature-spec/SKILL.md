@@ -33,7 +33,7 @@ Wait for all answers. At most one follow-up round if answers are ambiguous.
 Each file starts with `Status: Draft`. Only the user sets `Approved`.
 
 - **`requirements.md`** (WHAT and WHY, in behavior terms). Template: `assets/requirements.md`. Sections: Story, Purpose, Scope (in/out), Behavior (`R1, R2...`), Edge cases (`E1, E2...`), Open questions (empty before approval). **Forbidden:** library or package names, query or schema code, source file paths, code, test names. Test: if swapping a library would make a sentence false, move it to `plan.md`.
-- **`plan.md`** (HOW and verification). Template: `assets/plan.md`. Sections: Approach and decisions (two options with trade-offs each, marked `pending user` until chosen), Persistence (only if the feature stores data: what is stored and which data rules from `tech-stack.md` apply), Affected files, Tasks (numbered `- [ ]`, each one reviewable diff naming its tests tagged with the R/E ids they cover), Manual checks (steps and expected results for anything not covered by automated tests), Concepts likely new to the user, Rules check against `specs/tech-stack.md`, What I learned (left empty until validation).
+- **`plan.md`** (HOW and verification). Template: `assets/plan.md`. Sections: Approach and decisions (two options with trade-offs each, marked `pending user` until chosen), Persistence (only if the feature stores data: what is stored and which data rules from `tech-stack.md` apply), Affected files, Tasks (numbered `- [ ]`, each one reviewable diff naming its tests tagged with the R/E ids they cover), Manual checks (steps and expected results for anything not covered by automated tests), Rules check against `specs/tech-stack.md`.
 
 If a template cannot be read, use the section lists above.
 

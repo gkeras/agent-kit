@@ -23,11 +23,5 @@ What this feature stores, and which data rules from `specs/tech-stack.md` apply.
 ## Manual checks
 1. <Step to run manually>. Expected result: <observable outcome>
 
-## Concepts likely new to the user
-- ...
-
 ## Rules check
 Compliance with `specs/tech-stack.md`. Conflicts found: ...
-
-## What I learned
-- (filled during feature-validate)

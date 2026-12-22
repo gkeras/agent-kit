@@ -10,9 +10,9 @@ Run after each merged story. Keep it short. Propose edits as a diff and apply on
 ## Workflow
 
 1. **Branch:** make sure the default branch is up to date and the tree is clean, then create `docs/replan-<story-name>` (or the docs naming in `tech-stack.md`).
-2. **Review what happened:** read the finished spec folder (especially `plan.md`'s What I learned and any surprises) and the current code state.
+2. **Review what happened:** read the finished spec folder (especially `validation.md`'s `## Lessons` and any plan changes) and the current code state.
 3. **Roadmap:** is anything done, wrong, missing, too big, or in the wrong order? Promote items from `## Later`, split big stories, add discovered work. Keep every story a one-line user story and every phase independently shippable.
-4. **Tech stack & `AGENTS.md`:** did a decision change? Was an architecture or data rule missing (something that went wrong or nearly did)? Are the conventions and verification commands in `AGENTS.md` still right?
+4. **Tech stack & `AGENTS.md`:** did a decision change? Was an architecture or data rule missing (something that went wrong or nearly did)? Are the conventions and verification commands in `AGENTS.md` still right? Check `validation.md`'s `## Lessons`: a recurring or costly lesson is often a missing rule for `tech-stack.md` or `AGENTS.md`.
 5. **Design drafts:** if `tech-stack.md` mentions design drafts or reference documents, compare them with what was actually built. Update them where the design changed on purpose and flag unintended differences. The built code stays the truth.
 6. **Mission:** has the core idea or v1 scope drifted? Flag it. Do not rewrite the mission without the user's say.
 7. **Skills and process:** did any step of the SDD skills get in the way or get skipped? Propose small, project-agnostic edits to the skills.

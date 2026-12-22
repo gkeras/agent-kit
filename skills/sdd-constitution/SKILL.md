@@ -31,12 +31,16 @@ Show each file and wait for approval before the next.
 
 If a template cannot be read, use its section headings as listed above.
 
-### 5. Link it
+### 5. Protect private notes
+Make sure `.gitignore` exists and contains `specs/**/learned.md`. Show the change and wait for approval. Explain in one line that `learned.md` files hold the user's private learning notes and must never be committed.
+
+### 6. Link it
 Update `AGENTS.md` using `assets/AGENTS.md`: migrate any existing project rules you gathered in step 2, and fill in conventions, verification commands (verify each exists; mark unknown ones "to configure"), and git rules. Show `AGENTS.md` and wait for approval.
 
-### 6. Teach and stop
-Explain what each file is for and what goes wrong without it, then ask one comprehension check (a "what happens if...?" question the user answers in words). Suggest a `docs:` commit message. Do not commit or merge.
+### 7. Teach and stop
+Explain what each file is for and what goes wrong without it, including why `learned.md` is ignored by git, then ask one comprehension check (a "what happens if...?" question the user answers in words). Suggest a `docs:` commit message. Do not commit or merge.
 
 ## Constraints
 - Do not invent facts. Ask or mark "unknown".
 - Keep each file short enough to re-read at the start of every session.
+- Never write personal learning notes into committed files.

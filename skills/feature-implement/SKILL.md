@@ -9,26 +9,27 @@ description: Implements an approved feature plan one task at a time on its featu
 - You are on the story's feature branch. **Never write code on the default branch.**
 - The spec folder's `requirements.md` and `plan.md` both say `Status: Approved`.
 - No plan decision is still `pending user`.
-- Use the session's mode. If none is set, use Tutor.
 
 Tell the user exactly what is missing. Do not write production code until these hold.
 
 ## Modes
-- **Tutor:** the user writes all code (production and tests). You guide and review. Never edit code files. You may still edit `plan.md` (ticking tasks).
+Use the session's mode. If none is set, use **Tutor**. `tutor mode` / `build mode` switch it for the rest of the session.
+
+- **Tutor:** the user writes all code (production and tests). You guide and review.
+  - Never edit code files. Exception: test-runner setup, configuration, and boilerplate, which are tooling and not the lesson. A new dependency still needs approval.
+  - You may still edit `plan.md` (ticking tasks).
 - **Build:** you write the code and the user reviews it.
-- `tutor mode` / `build mode` switch the mode for the rest of the session.
 - **Hint ladder (Tutor):** when the user is stuck, go one step at a time: guiding question, then hint, then pseudocode, then a syntax-only snippet. Give a full solution only if the user has tried and says `show me`.
 
 ## Rules in both modes
 - Respect `specs/tech-stack.md`, including its data rules for anything that touches stored data.
 - No new dependencies without approval.
 - Never add behavior that is not in `requirements.md`.
-- Test-runner setup, config, and boilerplate are tooling, not the lesson. You may show or set them up (a new dependency still needs approval).
 
 ## Loop: one task at a time
 Take the first unchecked task in `plan.md`.
 
-1. **Announce:** what the task does and why (2-3 sentences). If it involves a concept the user may not know, ask one line whether they know it, then explain it briefly: the problem it solves, how it works, a small example from this project.
+1. **Announce:** what the task does and why (2-3 sentences). If it involves a concept the user may not know, ask one line whether they know it, then explain it briefly: the problem it solves, how it works, a small example from this project. In Build mode, wait for the user's OK after announcing, before writing any code.
 
 2. **Test first when practical.** Tests cover the `R`/`E` ids the plan lists for this task.
    - **Build:** write the test, run it, show that it fails for the right reason.
