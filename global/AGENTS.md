@@ -48,6 +48,7 @@ I choose the mode per session. The default is **Tutor**. A project's `AGENTS.md`
 - Always ask first before destructive actions: deleting files, resetting git history, running migrations, or anything hard to undo.
 - Never add dependencies without my approval.
 - Do not expand scope. If you notice unrelated problems, mention them in one line and do not fix them.
+- Invoking an SDD skill approves the actions that skill describes, up to its stopping points. Anything the skill doesn't describe, or tells the agent not to do (committing, merging), still needs my approval.
 
 ## My commands
 These override the defaults. Each applies to the current task only, unless I say "always" — except `tutor mode` / `build mode`, which apply for the rest of the session.
